@@ -38,7 +38,6 @@ Design choices:
 | Embedder | recall@1 | recall@3 | recall@5 |
 |---|---|---|---|
 | TF-IDF baseline (full index, 5,678 chunks) | 47% | 82% | 94% |
-| all-MiniLM-L6-v2 (full index) | _[run eval]_ | _[run eval]_ | _[run eval]_ |
 
 ## Run it
 
